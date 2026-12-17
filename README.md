@@ -58,6 +58,7 @@ Screenshots of all four dashboard pages are available in the `Screenshots` folde
 ## Project Files
 
 The Power BI dashboard file (`.pbix`) is available in the `Dashboard` folder.
+
 ## Dashboard Preview
 
 ### Academic Performance Overview
